@@ -1,0 +1,23 @@
+ID,Item,Value,Model 1:150,Source,Grade,Use,Status
+R001,Overall height (CTBUH),72.8 m,485.3 mm,https://www.skyscrapercenter.com/building/sara-kulturhus/26103,B,MASTER tower height,ADOPTED 2026-12-10 (user decision)
+R002,Overall height (architect/press),~75 m,500 mm,https://www.designboom.com/architecture/white-arkitekter-tallest-timber-building-completed-skelleftea-sweden-09-08-2021/,B,Cross-check only,Not used (+15 mm vs R001)
+R003,Overall height (EU prize entry),~80 m,533 mm,https://prizes.new-european-bauhaus.europa.eu/node/363773,C,Rejected outlier,Rejected
+R004,Storeys,20,-,CTBUH + sarakulturhus.se FAQ (floor 20 spa),A,Section/levels,Confirmed
+R005,Hotel module floors,Floors 6-18 (13 levels),-,https://www.sarakulturhus.se/en/faq/faq-construction-and-technology/,A,Tower section,Confirmed
+R006,Hotel module count,205 modules,-,https://archello.com/news/detail-clt-structure-of-the-sara-cultural-centre-skelleftea,B,Module grid,Verify
+R007,Tower system,Prefab CLT 3D modules stacked between 2 CLT cores (N+S); glulam corner posts in each module,-,FAQ + Archello,A,Structural model,Confirmed
+R008,Low-rise system,Glulam columns/beams; CLT cores and shear walls,-,FAQ + Archello,A,Podium structure,Confirmed
+R009,Steel,Steel trusses on floor 5 under hotel modules on glulam pillars; steel tie rods in south foyer glulam trusses,-,FAQ,A,Transfer level detail,Confirmed
+R010,Concrete,Floors 5-6 plant slabs (noise); slabs on floors 19-20 and roof (mass vs wind sway),-,FAQ,A,Material map,Confirmed
+R011,Cores,All lift shafts CLT; 8 lifts (1-3 to F4; 4-5 to F20; 6-7 to F19; 8 to F5),-,FAQ,A,Vertical circulation,Confirmed
+R012,Tower facade,Glass curtain wall; F20 spa facade black PV panels; fabric awnings,-,FAQ,A,Facade/material,Confirmed
+R013,Podium facade,Timber-clad volumes (cladding species/profile TBD),-,Metropolis / Archello photos,B,Elevations,Verify
+R014,North terrace,Floor 4; pine decking + glulam pergola (OrganoWood treated),-,FAQ,A,Terrace plan,Confirmed
+R015,Timber volume,~12200 m3,-,FAQ,A,Report only,Confirmed
+R016,PV,4 systems 170 kW (120 kW roofs); ~500 kWh battery,-,FAQ,A,Roof plan items,Confirmed
+R017,Structural engineers,Florian Kosche (Dipl.-Ing.); TK Botnia; WSP; timber Martinsons/Holmen; modules Derome,-,CTBUH / FAQ / Swedish Wood,B,Report,Confirmed
+R018,Completion,2021 (opened Sept 2021),-,Dezeen 2021-10-08; designboom,B,Report,Confirmed
+R019,Footprint L x W (site + tower),NOT PUBLISHED,-,To derive: Lantmateriet orthophoto / OpenStreetMap footprint,C,Site plan + massing,Open - Gate 02
+R020,Floor-to-floor heights,NOT PUBLISHED,-,To derive from facade photos vs total height,C,Sections,Open - Gate 02
+R021,Structural grid / column spacing,NOT PUBLISHED,-,Derive from interior photos / module width,C/D,Timber schedule,Open - Gate 02
+R022,Module size (room),NOT PUBLISHED,-,Request from Derome / White; else derive from facade bay count,C/D,Tower plan,Open - Gate 02

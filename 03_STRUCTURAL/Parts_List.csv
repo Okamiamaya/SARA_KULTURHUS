@@ -1,0 +1,76 @@
+part_id,component,module,material,L,W,T,qty,position,assembly_group,install_step,note
+A-001,Base top plate,A,MAT-MDF18,1200.0,800.0,18,1,z -18..0,A Base,1,
+A-002,Base frame long rail,A,MAT-PINE18x40,1200.0,40,18,2,"under A-001, long edges",A Base,1,frame = 40 mm electronics cavity (GATE 10)
+A-003,Base frame cross rail,A,MAT-PINE18x40,764.0,40,18,3,ends + middle,A Base,1,
+E-COR-NL-1,CLT core N long wall (lower),E,MAT-CLT1.5,126.67,120.0,1.5,2,z 0.0..126.7,C Podium,2,hollow core = vertical wiring chase
+E-COR-NL-2,CLT core N end wall (lower),E,MAT-CLT1.5,126.67,23.7,1.5,2,z 0.0..126.7,C Podium,2,
+E-COR-SL-1,CLT core S long wall (lower),E,MAT-CLT1.5,126.67,120.0,1.5,2,z 0.0..126.7,C Podium,2,hollow core = vertical wiring chase
+E-COR-SL-2,CLT core S end wall (lower),E,MAT-CLT1.5,126.67,23.7,1.5,2,z 0.0..126.7,C Podium,2,
+D-COL-F1,Podium glulam column F1-F2,D,MAT-BASS3x3,34.67,3.0,3.0,65,"grid 53.4 mm, see Part_Positions.csv",D Podium timber,3,grid is D estimate; also carries model slabs
+D-PIL-F1,Transfer glulam pillar F1-F2 (under F5 trusses),D,MAT-BASS3x3,34.67,3.0,3.0,20,"under truss nodes, see Part_Positions.csv",D Podium timber,3,FAQ: trusses stand on glulam pillars
+C-SLB-F2,"Podium slab F2 (footprint polygon, 2 core openings)",C,MAT-PLY2,808.4,393.8,2.0,1,top at z 36.7,C Podium,4,net area 2369 cm2; laser-cut from SARA_150_FOOTPRINT.dxf
+D-COL-F2,Podium glulam column F2-F3,D,MAT-BASS3x3,28.0,3.0,3.0,65,"grid 53.4 mm, see Part_Positions.csv",D Podium timber,4,grid is D estimate; also carries model slabs
+D-PIL-F2,Transfer glulam pillar F2-F3 (under F5 trusses),D,MAT-BASS3x3,28.0,3.0,3.0,20,"under truss nodes, see Part_Positions.csv",D Podium timber,4,FAQ: trusses stand on glulam pillars
+C-SLB-F3,"Podium slab F3 (footprint polygon, 2 core openings)",C,MAT-PLY2,808.4,393.8,2.0,1,top at z 66.7,C Podium,5,net area 2369 cm2; laser-cut from SARA_150_FOOTPRINT.dxf
+D-COL-F3,Podium glulam column F3-F4,D,MAT-BASS3x3,28.0,3.0,3.0,65,"grid 53.4 mm, see Part_Positions.csv",D Podium timber,5,grid is D estimate; also carries model slabs
+D-PIL-F3,Transfer glulam pillar F3-F4 (under F5 trusses),D,MAT-BASS3x3,28.0,3.0,3.0,20,"under truss nodes, see Part_Positions.csv",D Podium timber,5,FAQ: trusses stand on glulam pillars
+C-SLB-F4,"Podium slab F4 (footprint polygon, 2 core openings)",C,MAT-PLY2,808.4,393.8,2.0,1,top at z 96.7,C Podium,6,net area 2369 cm2; laser-cut from SARA_150_FOOTPRINT.dxf
+D-COL-F4,Podium glulam column F4-F5,D,MAT-BASS3x3,28.0,3.0,3.0,65,"grid 53.4 mm, see Part_Positions.csv",D Podium timber,6,grid is D estimate; also carries model slabs
+D-PIL-F4,Transfer glulam pillar F4-F5 (under F5 trusses),D,MAT-BASS3x3,28.0,3.0,3.0,20,"under truss nodes, see Part_Positions.csv",D Podium timber,6,FAQ: trusses stand on glulam pillars
+C-SLB-F5,"Podium slab F5 (footprint polygon, 2 core openings)",C,MAT-PLY2,808.4,393.8,2.0,1,top at z 126.7,C Podium,7,net area 2369 cm2; laser-cut from SARA_150_FOOTPRINT.dxf; tower zone gets concrete finish (R010)
+A-005,Podium fixing cleat (ripped from pine offcut),A,MAT-PINE18x40,20,12,12,6,"inside podium at 6 corners, see Construction Manual Phase 03",A Base,8,takes the A-004 threaded insert
+C-WAL-01,Podium perimeter wall panel,C,MAT-PLY2,150.47,124.67,2.0,1,edge v0-v1,C Podium,8,facade cladding added in GATE 06
+C-WAL-02,Podium perimeter wall panel,C,MAT-PLY2,44.3,124.67,2.0,1,edge v1-v2,C Podium,8,facade cladding added in GATE 06
+C-WAL-03,Podium perimeter wall panel,C,MAT-PLY2,291.58,124.67,2.0,1,edge v2-v3,C Podium,8,facade cladding added in GATE 06
+C-WAL-04,Podium perimeter wall panel,C,MAT-PLY2,333.71,124.67,2.0,1,edge v3-v4,C Podium,8,facade cladding added in GATE 06
+C-WAL-05,Podium perimeter wall panel,C,MAT-PLY2,197.74,124.67,2.0,1,edge v4-v5,C Podium,8,facade cladding added in GATE 06
+C-WAL-06,Podium perimeter wall panel,C,MAT-PLY2,19.44,124.67,2.0,1,edge v5-v6,C Podium,8,facade cladding added in GATE 06
+C-WAL-07,Podium perimeter wall panel,C,MAT-PLY2,126.72,124.67,2.0,1,edge v6-v7,C Podium,8,facade cladding added in GATE 06
+C-WAL-08,Podium perimeter wall panel,C,MAT-PLY2,237.02,124.67,2.0,1,edge v7-v8,C Podium,8,facade cladding added in GATE 06
+C-WAL-09,Podium perimeter wall panel,C,MAT-PLY2,18.79,124.67,2.0,1,edge v8-v9,C Podium,8,facade cladding added in GATE 06
+C-WAL-10,Podium perimeter wall panel,C,MAT-PLY2,269.19,124.67,2.0,1,edge v9-v10,C Podium,8,facade cladding added in GATE 06
+C-WAL-11,Podium perimeter wall panel,C,MAT-PLY2,90.64,124.67,2.0,1,edge v10-v11,C Podium,8,facade cladding added in GATE 06
+C-WAL-12,Podium perimeter wall panel,C,MAT-PLY2,135.11,124.67,2.0,1,edge v11-v12,C Podium,8,facade cladding added in GATE 06
+C-WAL-13,Podium perimeter wall panel,C,MAT-PLY2,73.56,124.67,2.0,1,edge v12-v13,C Podium,8,facade cladding added in GATE 06
+C-WAL-14,Podium perimeter wall panel,C,MAT-PLY2,142.85,124.67,2.0,1,edge v13-v14,C Podium,8,facade cladding added in GATE 06
+C-WAL-15,Podium perimeter wall panel,C,MAT-PLY2,128.12,124.67,2.0,1,edge v14-v15,C Podium,8,facade cladding added in GATE 06
+C-WAL-16,Podium perimeter wall panel,C,MAT-PLY2,19.44,124.67,2.0,1,edge v15-v16,C Podium,8,facade cladding added in GATE 06
+C-WAL-17,Podium perimeter wall panel,C,MAT-PLY2,103.64,124.67,2.0,1,edge v16-v0,C Podium,8,facade cladding added in GATE 06
+A-004,M3 threaded insert + M3x30 screw,A,MAT-M3,0,0,0,6,through A-001 into podium wall cleats,A Base,9,podium removable from base
+E-TRS-CH,F5 transfer truss chord,E,MAT-BRASS-SQ1.5,213.6,1.5,1.5,8,4 trusses x 2 chords on module wall lines,E Tower,10,truss depth 24.7
+E-TRS-DG,F5 transfer truss diagonal,E,MAT-BRASS-R1,34.39,1.0,1.0,32,"one per bay, alternating",E Tower,10,solder; paint dark grey
+E-TRS-VT,F5 transfer truss vertical,E,MAT-BRASS-R1,21.67,1.0,1.0,36,every bay node,E Tower,10,
+B-SLB-F6,Tower slab F6 (concrete),B,MAT-CONC2,213.6,120.0,2.0,1,"top at z 153.3, between cores",E Tower,11,
+E-SLB-F7,Tower slab F7 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 174.0, between cores",E Tower,11,
+E-SLB-F8,Tower slab F8 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 194.7, between cores",E Tower,11,
+E-SLB-F9,Tower slab F9 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 215.3, between cores",E Tower,11,
+E-CWL,Corridor wall (module back walls),E,MAT-BASS1,213.6,18.67,1.0,26,2 per module floor F6-F18,E Tower,12,light barrier rooms/corridor
+E-PST-F19,Tower glulam facade post,E,MAT-BASS3x3,21.33,3.0,3.0,18,18 per floor on F19,E Tower,12,visible behind glass; carries model slabs
+E-PST-F20,Tower glulam facade post,E,MAT-BASS3x3,28.0,3.0,3.0,18,18 per floor on F20,E Tower,12,visible behind glass; carries model slabs
+E-PST-F6..F18,Tower glulam facade post,E,MAT-BASS3x3,18.67,3.0,3.0,234,18 per floor on F6-F18,E Tower,12,visible behind glass; carries model slabs
+E-PWL,Module party wall,E,MAT-BASS1,50.0,18.67,1.0,182,"7 per row, 2 rows, F6-F18",E Tower,12,per-room light isolation (LED zones)
+E-SLB-F10,Tower slab F10 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 236.0, between cores",E Tower,12,
+E-SLB-F11,Tower slab F11 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 256.7, between cores",E Tower,12,
+E-SLB-F12,Tower slab F12 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 277.3, between cores",E Tower,12,
+E-SLB-F13,Tower slab F13 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 298.0, between cores",E Tower,12,
+E-SLB-F14,Tower slab F14 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 318.7, between cores",E Tower,13,
+E-SLB-F15,Tower slab F15 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 339.3, between cores",E Tower,13,
+E-SLB-F16,Tower slab F16 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 360.0, between cores",E Tower,13,
+E-SLB-F17,Tower slab F17 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 380.7, between cores",E Tower,13,
+B-SLB-F19,Tower slab F19 (concrete),B,MAT-CONC2,213.6,120.0,2.0,1,"top at z 422.0, between cores",E Tower,14,
+B-SLB-F20,Tower slab F20 (concrete),B,MAT-CONC2,213.6,120.0,2.0,1,"top at z 445.3, between cores",E Tower,14,
+B-SLB-ROOF,Tower slab ROOF (concrete),B,MAT-CONC2,213.6,120.0,2.0,1,"top at z 475.3, between cores",E Tower,14,
+E-SLB-F18,Tower slab F18 (CLT module floor),E,MAT-PLY2,213.6,120.0,2.0,1,"top at z 401.3, between cores",E Tower,14,
+E-COR-NU-1,CLT core N long wall (upper),E,MAT-CLT1.5,348.67,120.0,1.5,2,z 126.7..475.3,E Tower,20,hollow core = vertical wiring chase
+E-COR-NU-2,CLT core N end wall (upper),E,MAT-CLT1.5,348.67,23.7,1.5,2,z 126.7..475.3,E Tower,20,
+E-COR-SU-1,CLT core S long wall (upper),E,MAT-CLT1.5,348.67,120.0,1.5,2,z 126.7..475.3,E Tower,20,hollow core = vertical wiring chase
+E-COR-SU-2,CLT core S end wall (upper),E,MAT-CLT1.5,348.67,23.7,1.5,2,z 126.7..475.3,E Tower,20,
+F-GLZ-EW,Tower curtain wall sheet E/W,F,MAT-ACR1,267.0,292.0,1.0,2,"F6..F20, long faces",F Facade,21,
+F-GLZ-NS,Tower curtain wall sheet N/S,F,MAT-ACR1,122.0,292.0,1.0,2,"F6..F20, end faces over cores",F Facade,21,
+F-PV-EW,F20 PV facade band E/W,F,MAT-STY1-BLK,267.0,30.0,1.0,2,F20..ROOF,F Facade,21,
+F-PV-NS,F20 PV facade band N/S,F,MAT-STY1-BLK,122.0,30.0,1.0,2,F20..ROOF,F Facade,21,
+F-TRC-EW,F5 plant/transfer cladding E/W,F,MAT-STY1-GRY,267.0,26.67,1.0,2,F5..F6,F Facade,21,
+F-TRC-NS,F5 plant/transfer cladding N/S,F,MAT-STY1-GRY,122.0,26.67,1.0,2,F5..F6,F Facade,21,
+G-PAR-EW,Tower roof parapet E/W,G,MAT-BASS1,267.0,10.0,1.0,2,ROOF..TOP,G Roof,22,
+G-PAR-NS,Tower roof parapet N/S,G,MAT-BASS1,122.0,10.0,1.0,2,ROOF..TOP,G Roof,22,
+H-DWL-01,Brass locating dowel tower->podium cores,H,MAT-BRASS-R3,20,3,3,4,2 per core at F5,H Connections,30,

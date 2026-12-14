@@ -1,0 +1,26 @@
+ID,Item,Real,Model 1:150 (mm),Source,Grade,Fabrication note,ADOPTED model (mm)
+D001,Overall height (to architectural top),72.8 m,485.3,R001 CTBUH,B,Master dimension (user decision 2026-12-10),485.3
+D002,Overall length (long axis),121.3 m,808.4,OSM way 1079800552 (orthophoto-traced),C,+/-1.5 m real = +/-10 mm; check vs Lantmateriet,808.4
+D003,Overall width (short axis),59.1 m,393.8,OSM way 1079800552,C,same accuracy as D002,393.8
+D004,Footprint area,5475 m2,243300 mm2,OSM polygon,C,Outline in 04_CAD_MODELS/DXF/SARA_150_FOOTPRINT.dxf,-
+D005,Orientation,Long axis bearing ~008 deg (near N-S),-,OSM,C,Model +X = long axis; mark north arrow on base,-
+D006,Tower footprint (L x D),~40 x ~18 m (ESTIMATE),~267 x ~120,Derived: 16 modules/floor (205/13) in 2 rows + corridor + N/S cores,D,ADOPTED as D estimate (user decision 2026-12-10); replace if measured,267 x 120
+D007,Base board,180 x 120 m site window,1200 x 800,Model decision,D,Footprint 808x394 centred; ~26 m real context each long end,1200 x 800
+L00,F1 ground floor level,+0.00 m,0.0,Datum,D,Top of base finish = 0,0.0
+L01,F1 to F2,5.5 m,36.7,Assumption (foyer/stage volumes),D,Replace with photo/drawing value,36.7
+L02,F2 to F3,4.5 m,30.0,Assumption,D,,30.0
+L03,F3 to F4,4.5 m,30.0,Assumption,D,,30.0
+L04,F4 to F5 (podium top / N terrace at F4),4.5 m,30.0,Assumption,D,Podium F1-F4 total 19.0 m = 126.7 mm,30.0
+L05,F5 transfer+plant (steel trusses + concrete slab),4.0 m,26.7,R009/R010 + assumption,D,Steel truss level - expose in section model,26.7
+L06,F6-F18 hotel module floors (13 x),3.1 m each = 40.3 m,20.7 each = 268.7,R005 + assumed module height,D,Module stack starts +23.0 m (153.3 mm),20.7
+L19,F19,3.5 m,23.3,Assumption,D,Concrete slab (R010),23.3
+L20,F20 spa,4.5 m,30.0,Assumption,D,Concrete slab + PV facade (R010/R012),30.0
+L21,Roof + parapet to top,1.5 m,10.0,Balance to D001,D,Closes sum to 72.8 m,10.0
+CHK,Sum of levels,72.8 m,485.3,L01..L21,-,Sum check OK,485.3
+M01,Floor slab (CLT/module floor),~0.30 m,2.0,Assumption,D,Min 2.0 mm birch ply,2.0
+M02,CLT wall / core wall,~0.20 m,1.33,Assumption,D,Fabricate 1.5 mm basswood (+0.17 visual/rigidity),1.5
+M03,Glulam column,~0.40 x 0.40 m,2.67 x 2.67,Assumption,D,Use 3.0 x 3.0 basswood stock (+0.33 structural),3.0 x 3.0
+M04,Curtain-wall mullion,~0.06 m,0.4,Assumption,D,0.5 mm vinyl strip or laser-scored line (+0.1 visual),0.5
+M05,Glazing,~0.03 m,0.2,Real,C,1.0 mm clear acrylic (stiffness),1.0
+M06,Door,2.1 x 1.0 m,14.0 x 6.7,Standard,D,,14.0 x 6.7
+M07,Human figure (reference),1.75 m,11.7,Standard,-,Scale figures 1:150 (N-gauge-adjacent; check pack labelled 1:150),11.7

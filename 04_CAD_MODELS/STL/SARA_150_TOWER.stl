@@ -1,0 +1,86 @@
+solid TOWER
+facet normal 0.000000 0.000000 1.000000
+ outer loop
+  vertex 7.000 185.000 485.333
+  vertex 7.000 65.000 485.333
+  vertex 274.000 65.000 485.333
+ endloop
+endfacet
+facet normal 0.000000 0.000000 -1.000000
+ outer loop
+  vertex 7.000 185.000 153.333
+  vertex 274.000 65.000 153.333
+  vertex 7.000 65.000 153.333
+ endloop
+endfacet
+facet normal 0.000000 -0.000000 1.000000
+ outer loop
+  vertex 274.000 65.000 485.333
+  vertex 274.000 185.000 485.333
+  vertex 7.000 185.000 485.333
+ endloop
+endfacet
+facet normal 0.000000 0.000000 -1.000000
+ outer loop
+  vertex 274.000 65.000 153.333
+  vertex 7.000 185.000 153.333
+  vertex 274.000 185.000 153.333
+ endloop
+endfacet
+facet normal 0.000000 -1.000000 0.000000
+ outer loop
+  vertex 7.000 65.000 153.333
+  vertex 274.000 65.000 153.333
+  vertex 274.000 65.000 485.333
+ endloop
+endfacet
+facet normal 0.000000 -1.000000 0.000000
+ outer loop
+  vertex 7.000 65.000 153.333
+  vertex 274.000 65.000 485.333
+  vertex 7.000 65.000 485.333
+ endloop
+endfacet
+facet normal 1.000000 0.000000 0.000000
+ outer loop
+  vertex 274.000 65.000 153.333
+  vertex 274.000 185.000 153.333
+  vertex 274.000 185.000 485.333
+ endloop
+endfacet
+facet normal 1.000000 0.000000 0.000000
+ outer loop
+  vertex 274.000 65.000 153.333
+  vertex 274.000 185.000 485.333
+  vertex 274.000 65.000 485.333
+ endloop
+endfacet
+facet normal 0.000000 1.000000 0.000000
+ outer loop
+  vertex 274.000 185.000 153.333
+  vertex 7.000 185.000 153.333
+  vertex 7.000 185.000 485.333
+ endloop
+endfacet
+facet normal 0.000000 1.000000 -0.000000
+ outer loop
+  vertex 274.000 185.000 153.333
+  vertex 7.000 185.000 485.333
+  vertex 274.000 185.000 485.333
+ endloop
+endfacet
+facet normal -1.000000 0.000000 0.000000
+ outer loop
+  vertex 7.000 185.000 153.333
+  vertex 7.000 65.000 153.333
+  vertex 7.000 65.000 485.333
+ endloop
+endfacet
+facet normal -1.000000 0.000000 0.000000
+ outer loop
+  vertex 7.000 185.000 153.333
+  vertex 7.000 65.000 485.333
+  vertex 7.000 185.000 485.333
+ endloop
+endfacet
+endsolid TOWER

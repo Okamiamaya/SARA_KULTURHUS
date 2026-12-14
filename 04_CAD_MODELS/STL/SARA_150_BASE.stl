@@ -1,0 +1,86 @@
+solid BASE
+facet normal 0.000000 0.000000 1.000000
+ outer loop
+  vertex -195.800 596.900 0.000
+  vertex -195.800 -203.100 0.000
+  vertex 1004.200 -203.100 0.000
+ endloop
+endfacet
+facet normal 0.000000 0.000000 -1.000000
+ outer loop
+  vertex -195.800 596.900 -18.000
+  vertex 1004.200 -203.100 -18.000
+  vertex -195.800 -203.100 -18.000
+ endloop
+endfacet
+facet normal 0.000000 -0.000000 1.000000
+ outer loop
+  vertex 1004.200 -203.100 0.000
+  vertex 1004.200 596.900 0.000
+  vertex -195.800 596.900 0.000
+ endloop
+endfacet
+facet normal 0.000000 0.000000 -1.000000
+ outer loop
+  vertex 1004.200 -203.100 -18.000
+  vertex -195.800 596.900 -18.000
+  vertex 1004.200 596.900 -18.000
+ endloop
+endfacet
+facet normal 0.000000 -1.000000 0.000000
+ outer loop
+  vertex -195.800 -203.100 -18.000
+  vertex 1004.200 -203.100 -18.000
+  vertex 1004.200 -203.100 0.000
+ endloop
+endfacet
+facet normal 0.000000 -1.000000 0.000000
+ outer loop
+  vertex -195.800 -203.100 -18.000
+  vertex 1004.200 -203.100 0.000
+  vertex -195.800 -203.100 0.000
+ endloop
+endfacet
+facet normal 1.000000 0.000000 0.000000
+ outer loop
+  vertex 1004.200 -203.100 -18.000
+  vertex 1004.200 596.900 -18.000
+  vertex 1004.200 596.900 0.000
+ endloop
+endfacet
+facet normal 1.000000 0.000000 0.000000
+ outer loop
+  vertex 1004.200 -203.100 -18.000
+  vertex 1004.200 596.900 0.000
+  vertex 1004.200 -203.100 0.000
+ endloop
+endfacet
+facet normal 0.000000 1.000000 0.000000
+ outer loop
+  vertex 1004.200 596.900 -18.000
+  vertex -195.800 596.900 -18.000
+  vertex -195.800 596.900 0.000
+ endloop
+endfacet
+facet normal 0.000000 1.000000 -0.000000
+ outer loop
+  vertex 1004.200 596.900 -18.000
+  vertex -195.800 596.900 0.000
+  vertex 1004.200 596.900 0.000
+ endloop
+endfacet
+facet normal -1.000000 0.000000 0.000000
+ outer loop
+  vertex -195.800 596.900 -18.000
+  vertex -195.800 -203.100 -18.000
+  vertex -195.800 -203.100 0.000
+ endloop
+endfacet
+facet normal -1.000000 0.000000 0.000000
+ outer loop
+  vertex -195.800 596.900 -18.000
+  vertex -195.800 -203.100 0.000
+  vertex -195.800 596.900 0.000
+ endloop
+endfacet
+endsolid BASE

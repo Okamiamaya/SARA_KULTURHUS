@@ -1,0 +1,14 @@
+material,kind,parts,net,stock,stock_qty,yield_pct,max_part
+MAT-BASS3x3,strip,610,15344 mm,600 mm stick,27,95,34.7 mm
+MAT-BRASS-R3,strip,4,80 mm,305 mm stick,1,26,20.0 mm
+MAT-BRASS-SQ1.5,strip,8,1709 mm,305 mm stick,8,70,213.6 mm
+MAT-BRASS-R1,strip,68,1881 mm,305 mm stick,7,88,34.4 mm
+MAT-MDF18,sheet,1,0.960 m2,GATE 05,,,1200 x 800 mm
+MAT-PLY2,sheet,33,1.552 m2,GATE 05,,,808 x 394 mm
+MAT-CLT1.5,sheet,16,0.273 m2,GATE 05,,,349 x 120 mm
+MAT-CONC2,sheet,4,0.103 m2,GATE 05,,,214 x 120 mm
+MAT-BASS1,sheet,212,0.281 m2,GATE 05,,,267 x 19 mm
+MAT-ACR1,sheet,4,0.227 m2,GATE 05,,,292 x 267 mm
+MAT-STY1-BLK,sheet,4,0.023 m2,GATE 05,,,267 x 30 mm
+MAT-STY1-GRY,sheet,4,0.021 m2,GATE 05,,,267 x 27 mm
+MAT-PINE18x40,strip,11,4812 mm,GATE 05,,,1200 mm
